@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//mnt/l/_projects/**)",
+      "Bash(dir \"L:\\\\_projects\\\\IndustryMatcher\")",
+      "Bash(python3 -c \"from docx import Document; doc = Document\\('Local LLM Industry Classification Setup.docx'\\); print\\('\\\\n'.join\\([p.text for p in doc.paragraphs]\\)\\)\")",
+      "Bash(unzip -p \"Local LLM Industry Classification Setup.docx\" word/document.xml)",
+      "Bash(python3 -c \"import sys; import xml.etree.ElementTree as ET; root = ET.parse\\(sys.stdin\\).getroot\\(\\); print\\('\\\\\\\\n'.join\\([t.text for t in root.iter\\('{http://schemas.openxmlformats.org/wordprocessingml/2006/main}t'\\) if t.text]\\)\\)\")",
+      "Bash(python3 -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(iconv -f UTF-8 -t UTF-8)",
+      "Bash(sed 's/<[^>]*>//g')",
+      "Bash(git *)",
+      "Bash(unzip -p \"/l/_projects/IndustryMatcher/Local LLM Industry Classification Setup.docx\" word/document.xml)",
+      "Bash(python *)",
+      "Bash(curl -s http://localhost:11434/api/tags)",
+      "Bash(pip install *1/btw clear)",
+      "Bash(pip install *)",
+      "Skill(update-config)",
+      "Bash(python classify_claude.py)",
+      "Bash(ollama list *)",
+      "Bash(start *)",
+      "Bash(ollama pull *)"
+    ]
+  }
+}

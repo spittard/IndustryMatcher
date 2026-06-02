@@ -1,0 +1,102 @@
+[
+  {
+    "row_id": 7878957,
+    "query_company": "Visit Salt Lake",
+    "query_city": "San Francisco",
+    "query_state": "CA",
+    "primary_industry": "",
+    "secondary_industry": "",
+    "confidence_score": "",
+    "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cbf3WHU8HAz3rK7pTMEgA'}"
+  },
+  {
+    "row_id": 7879015,
+    "query_company": "Servant Keeper, LLC",
+    "query_city": "Elizabethtown",
+    "query_state": "KY",
+    "primary_industry": "",
+    "secondary_industry": "",
+    "confidence_score": "",
+    "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cbf3WJbbBJRox8RChYNTm'}"
+  },
+  {
+    "row_id": 7879342,
+    "query_company": "NWACUHO - Northwest Association of College & University Housing Officers",
+    "query_city": "Fairbanks",
+    "query_state": "AK",
+    "primary_industry": "",
+    "secondary_industry": "",
+    "confidence_score": "",
+    "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cbf3WK8Lf4PDTVbnwMZoh'}"
+  },
+  {
+    "row_id": 7879999,
+    "query_company": "meeting Source Prestige Global",
+    "query_city": "Arlington Heights",
+    "query_state": "IL",
+    "primary_industry": "",
+    "secondary_industry": "",
+    "confidence_score": "",
+    "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cbf3WKdMM4dFDkKyaM2fv'}"
+  },
+  {
+    "row_id": 7880589,
+    "query_company": "Women of Power Conference",
+    "query_city": "",
+    "query_state": "",
+    "primary_industry": "",
+    "secondary_industry": "",
+    "confidence_score": "",
+    "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cbf3WLA6ey2PfziT1ybo2'}"
+  },
+  {
+    "row_id": 7880640,
+    "query_company": "Corporation Of Hamilton",
+    "query_city": "Hamilton",
+    "query_state": "Bermuda",
+    "primary_industry": "",
+    "secondary_industry": "",
+    "confidence_score": "",
+    "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cbf3WLkKdM3M4adqrb9YW'}"
+  },
+  {
+    "row_id": 7880903,
+    "query_company": "Corporation of Hamilton",
+    "query_city": "",
+    "query_state": "",
+    "primary_industry": "",
+    "secondary_industry": "",
+    "confidence_score": "",
+    "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cbf3WMYwntEiF2UGpVZri'}"
+  },
+  {
+    "row_id": 7880904,
+    "query_company": "Corporation Of Hamilton",
+    "query_city": "Pembroke",
+    "query_state": "Bermuda",
+    "primary_industry": "",
+    "secondary_industry": "",
+    "confidence_score": "",
+    "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cbf3WN5wYBb2JP9dwWCE7'}"
+  },
+  {
+    "row_id": 7880905,
+    "query_company": "Corporation Of Hamilton",
+    "query_city": "Pembroke",
+    "query_state": "Bermuda",
+    "primary_industry": "",
+    "secondary_industry": "",
+    "confidence_score": "",
+    "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cbf3WNffejpj5774fkPdo'}"
+  },
+  {
+    "row_id": 7880906,
+    "query_company": "Corporation Of Hamilton",
+    "query_city": "",
+    "query_state": "Bermuda",
+    "primary_industry": "",
+    "secondary_industry": "",
+    "confidence_score": "",
+    "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cbf3WPGNtyeNCgwkCfvPf'}"
+  }
+]
