@@ -52,6 +52,8 @@ _EVENT_WORDS = re.compile(
 )
 _YEAR_CODE = re.compile(r"\b20(2[4-9]|3\d)\b")  # 2024-2039
 _BOOKING_CODE = re.compile(r"(pro-ven/|\d{6,}/|/\d{4,}/|^rfp\s*#?\s*\d+)", re.IGNORECASE)
+# Alphanumeric booking codes: 8+ char tokens with mixed letters+digits e.g. XJNZXHNB8NP, H5NKXH55PJT
+_ALPHA_CODE = re.compile(r"\b[A-Z0-9]{8,}\b")
 # Conservative personal name detection — only fire on known common first names
 _COMMON_FIRST_NAMES = {
     "james","john","robert","michael","william","david","richard","joseph","thomas","charles",
@@ -67,17 +69,25 @@ _COMMON_FIRST_NAMES = {
     "william","sharon","sofia","isabella","olivia","james","oliver","noah","liam","elijah",
     "sharon","bellamy","isom","hernandez","bennett","choy","dowell",  # known personal names from data
 }
-_PERSONAL_NAME = re.compile(r"^([A-Z][a-z]{2,})\s([A-Z][a-z]{2,})$")
+# Also match "Firstname M. Lastname III" style names
+_PERSONAL_NAME = re.compile(r"^([A-Z][a-z]{2,})(\s[A-Z]\.)?\s([A-Z][a-z]{2,})(\s(Jr\.|Sr\.|III|II|IV))?$")
 
 def fast_classify(name):
     """Return (primary, secondary, confidence, flag) if we can skip LLM, else None."""
     # Booking / internal codes
     if _BOOKING_CODE.search(name):
         return ("Events & Conferences", "", 0.80, "AUTO_EVENT")
+    # Alphanumeric booking tokens (e.g. XJNZXHNB8NP, H5NKXH55PJT)
+    if _ALPHA_CODE.search(name):
+        return ("", "", 0.00, "BOOKING_CODE")
     # Pure personal name
     m = _PERSONAL_NAME.match(name.strip())
     if m and m.group(1).lower() in _COMMON_FIRST_NAMES:
         return ("", "", 0.00, "PERSONAL_NAME")
+    # Also catch "Firstname T. Lastname" with middle initial
+    if m and m.group(2) and m.group(3):  # has middle initial
+        if m.group(1).lower() in _COMMON_FIRST_NAMES:
+            return ("", "", 0.00, "PERSONAL_NAME")
     # Strong event signal: event keyword + year in same name
     has_event = bool(_EVENT_WORDS.search(name))
     has_year = bool(_YEAR_CODE.search(name))
