@@ -1,4 +1,5 @@
 import json
+import os
 import sys
 import csv
 import time
@@ -6,7 +7,7 @@ import argparse
 import requests
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-OLLAMA_URL = "http://localhost:11434/api/generate"
+OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434/api/generate")
 MODEL = "qwen2.5:14b"
 MAX_RETRIES = 3
 RETRY_DELAY = 2  # seconds between retries, multiplied by attempt number

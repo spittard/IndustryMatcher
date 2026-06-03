@@ -1,0 +1,11 @@
+data/plugging_matches_industry.json
+data/rerun_candidates.json
+data/taxonomy_normalized.json
+data/validation_report.json
+data/run_all.log
+data/test_*.json
+data/test_*.csv
+data/*.csv
+__pycache__/
+*.pyc
+.env
